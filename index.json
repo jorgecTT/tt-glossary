@@ -17,10 +17,10 @@
     "articles": {
       "file": "articles.json",
       "url": "https://raw.githubusercontent.com/jorgecTT/tt-glossary/main/articles.json",
-      "bytes": 77637,
-      "sha256": "095f657d13853767ca39a1476f87f640356061321851a73f53a2ea4f944038f6",
+      "bytes": 78549,
+      "sha256": "aa3a76f58c71e607ebf783d978aea7c0ed98b9fa4eab518d6cb2849cb79e6ac0",
       "description": "translationKey -> published EN/ES/PT Help Center URLs.",
-      "count": 218
+      "count": 221
     },
     "corpus": {
       "file": "corpus_full.json",

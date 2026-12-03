@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "count": 218,
+  "count": 221,
   "articles": [
     {
       "translationKey": "1. program overview",
@@ -1183,6 +1183,16 @@
       "notes": ""
     },
     {
+      "translationKey": "how to use job manager",
+      "audience": "pro",
+      "titleEN": "How to use Job Manager",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/job-manager",
+      "urlES": "",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
       "translationKey": "how to use quick replies",
       "audience": "pro",
       "titleEN": "How to use quick replies",
@@ -1199,6 +1209,16 @@
       "titleES": "Cómo utilizar plantillas de cotización",
       "urlEN": "https://help.thumbtack.com/article/quote-templates",
       "urlES": "https://help.thumbtack.com/article/como-utilizar-plantillas-de-cotizacion",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
+      "translationKey": "how to use the marketing kit",
+      "audience": "pro",
+      "titleEN": "How to use the Marketing Kit",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/marketing-kit",
+      "urlES": "",
       "urlPT": "",
       "notes": ""
     },
@@ -1221,6 +1241,16 @@
       "urlES": "",
       "urlPT": "",
       "notes": ""
+    },
+    {
+      "translationKey": "how to use your ai assistant",
+      "audience": "pro",
+      "titleEN": "How to use your AI assistant",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/toolkit-ai-assistant",
+      "urlES": "",
+      "urlPT": "",
+      "notes": "duplicate EN: 1LxKi_1oqsEzlQnhcUjUZyZXND3WzGB7dWJpdyABxZ_A"
     },
     {
       "translationKey": "how to verify a pro’s insurance",
