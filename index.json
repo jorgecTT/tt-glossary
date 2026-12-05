@@ -25,10 +25,10 @@
     "corpus": {
       "file": "corpus_full.json",
       "url": "https://raw.githubusercontent.com/jorgecTT/tt-glossary/main/corpus_full.json",
-      "bytes": 7796885,
-      "sha256": "f12e023bbf9fa8a59400f4ae1bbce0edf71a176f00eea58953fb6329822dc5e3",
+      "bytes": 7876439,
+      "sha256": "dde1201006bf10a7637751dcc53b6b8b8428ee12896f40b86b5f06a5b02a6439",
       "description": "The full content index: Help Center articles + internal KAs, EN/ES/PT, including fullText and publishedUrl. Authority: the corpus Sheet.",
-      "count": 568
+      "count": 572
     },
     "glossary": {
       "file": "glossary.json",
