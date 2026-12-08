@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "count": 223,
+  "count": 224,
   "articles": [
     {
       "translationKey": "1. program overview",
@@ -458,6 +458,16 @@
       "titleEN": "How much do I pay for leads and opportunities",
       "titleES": "",
       "urlEN": "https://help.thumbtack.com/article/pay-for-leads",
+      "urlES": "",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
+      "translationKey": "how my ai assistant works",
+      "audience": "pro",
+      "titleEN": "How my AI assistant works",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/ai-assistant",
       "urlES": "",
       "urlPT": "",
       "notes": ""
