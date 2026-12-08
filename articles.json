@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "count": 221,
+  "count": 223,
   "articles": [
     {
       "translationKey": "1. program overview",
@@ -724,10 +724,20 @@
     },
     {
       "translationKey": "how to manage my business insurance",
+      "audience": "",
+      "titleEN": "",
+      "titleES": "",
+      "urlEN": "",
+      "urlES": "",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
+      "translationKey": "how to manage my business insurance",
       "audience": "pro",
-      "titleEN": "How to manage my business insurance",
+      "titleEN": "",
       "titleES": "Cómo administrar el seguro de su negocio",
-      "urlEN": "https://help.thumbtack.com/article/how-to-add-my-business-insurance",
+      "urlEN": "",
       "urlES": "https://help.thumbtack.com/article/como-agregar-el-seguro-de-su-negocio",
       "urlPT": "",
       "notes": ""
@@ -1884,10 +1894,20 @@
     },
     {
       "translationKey": "what are claimable jobs?",
+      "audience": "",
+      "titleEN": "",
+      "titleES": "",
+      "urlEN": "",
+      "urlES": "",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
+      "translationKey": "what are claimable jobs?",
       "audience": "pro",
-      "titleEN": "What are preset jobs",
+      "titleEN": "",
       "titleES": "¿Qué son los trabajos preestablecidos",
-      "urlEN": "https://help.thumbtack.com/article/claimable-job",
+      "urlEN": "",
       "urlES": "https://help.thumbtack.com/article/que-son-los-trabajos-reclamables",
       "urlPT": "",
       "notes": ""
