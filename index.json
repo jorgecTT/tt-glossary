@@ -17,8 +17,8 @@
     "articles": {
       "file": "articles.json",
       "url": "https://raw.githubusercontent.com/jorgecTT/tt-glossary/main/articles.json",
-      "bytes": 79078,
-      "sha256": "306b6fb0c5e1cbef1e2e37719ecedbe50b6e23b7f7b6a74cb35cb4c094de9564",
+      "bytes": 79253,
+      "sha256": "56752d4b491bd36d4f46bbc4ded762d6b085d70f8ee7eb3baf1eeada684a61d3",
       "description": "translationKey -> published EN/ES/PT Help Center URLs.",
       "count": 224
     },

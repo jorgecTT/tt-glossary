@@ -483,6 +483,16 @@
       "notes": ""
     },
     {
+      "translationKey": "how my moen flo install works [customer]",
+      "audience": "customer",
+      "titleEN": "How my Moen Flo install works",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/my-moen-flo-install",
+      "urlES": "",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
       "translationKey": "how thumbtack works",
       "audience": "pro",
       "titleEN": "How Thumbtack works",
@@ -1904,20 +1914,10 @@
     },
     {
       "translationKey": "what are claimable jobs?",
-      "audience": "",
-      "titleEN": "",
-      "titleES": "",
-      "urlEN": "",
-      "urlES": "",
-      "urlPT": "",
-      "notes": ""
-    },
-    {
-      "translationKey": "what are claimable jobs?",
       "audience": "pro",
-      "titleEN": "",
+      "titleEN": "What are preset jobs",
       "titleES": "¿Qué son los trabajos preestablecidos",
-      "urlEN": "",
+      "urlEN": "https://help.thumbtack.com/article/claimable-job",
       "urlES": "https://help.thumbtack.com/article/que-son-los-trabajos-reclamables",
       "urlPT": "",
       "notes": ""
