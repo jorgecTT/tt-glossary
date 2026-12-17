@@ -48,8 +48,8 @@
     "masterbook": {
       "file": "masterbook.json",
       "url": "https://raw.githubusercontent.com/jorgecTT/tt-glossary/main/masterbook.json",
-      "bytes": 575435,
-      "sha256": "2caadd92f6354ce92f8072d51324122c97fe5e4138682b4a5503596048bc2695",
+      "bytes": 574873,
+      "sha256": "c64d8f42cb6871f292aa9ee843e3adfb6fde0ba08efe89250ed83a445b4d1d49",
       "description": "Translation memory: previously approved ES content keyed by translationKey.",
       "count": 112
     }
