@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "count": 224,
+  "count": 225,
   "articles": [
     {
       "translationKey": "1. program overview",
@@ -539,6 +539,16 @@
       "titleES": "Cómo agregar fotos y videos",
       "urlEN": "https://help.thumbtack.com/article/photos-and-videos",
       "urlES": "https://help.thumbtack.com/article/como-agregar-fotos-videos",
+      "urlPT": "",
+      "notes": ""
+    },
+    {
+      "translationKey": "how to add team members to your thumbtack account",
+      "audience": "pro",
+      "titleEN": "How to add team members to your Thumbtack account",
+      "titleES": "",
+      "urlEN": "https://help.thumbtack.com/article/team-members",
+      "urlES": "",
       "urlPT": "",
       "notes": ""
     },
